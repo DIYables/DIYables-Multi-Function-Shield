@@ -1,0 +1,49 @@
+# Datatypes (KEYWORD1)
+DIYables_MultiFuncShield	KEYWORD1
+MFS	KEYWORD1
+MFS_Button	KEYWORD1
+MFS_LED	KEYWORD1
+MFS_Buzzer	KEYWORD1
+MFS_Display	KEYWORD1
+MFS_Pins	KEYWORD1
+SegChars	KEYWORD1
+
+# Component Objects (KEYWORD1)
+display	KEYWORD1
+button1	KEYWORD1
+button2	KEYWORD1
+button3	KEYWORD1
+led1	KEYWORD1
+led2	KEYWORD1
+led3	KEYWORD1
+led4	KEYWORD1
+buzzer	KEYWORD1
+
+# Methods (KEYWORD2)
+begin	KEYWORD2
+loop	KEYWORD2
+button	KEYWORD2
+led	KEYWORD2
+allLedsOn	KEYWORD2
+allLedsOff	KEYWORD2
+allLedsBlink	KEYWORD2
+readPot	KEYWORD2
+readPotPercent	KEYWORD2
+readTemperature	KEYWORD2
+isPressed	KEYWORD2
+isReleased	KEYWORD2
+setDebounceTime	KEYWORD2
+turnON	KEYWORD2
+turnOFF	KEYWORD2
+toggle	KEYWORD2
+blink	KEYWORD2
+isOn	KEYWORD2
+beep	KEYWORD2
+stop	KEYWORD2
+isBeeping	KEYWORD2
+print	KEYWORD2
+clear	KEYWORD2
+setDot	KEYWORD2
+setNumber	KEYWORD2
+setChar	KEYWORD2
+show	KEYWORD2
